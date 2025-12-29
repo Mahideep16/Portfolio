@@ -102,4 +102,4 @@ Feel free to reach out for collaborations or just a friendly chat!
 
 ---
 
-Made with ❤️ using React and Vite
+Made with love and passion using React and Vite
