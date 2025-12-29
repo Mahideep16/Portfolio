@@ -2,6 +2,10 @@
 
 A modern, interactive portfolio website built with React and Vite, featuring smooth animations, theme switching, and a beautiful UI showcasing my projects, skills, and experience.
 
+## 🌐 Live Demo
+
+**[View Live Demo](https://portfolio-blond-three-43.vercel.app/)**
+
 ## 🚀 Features
 
 - **Responsive Design**: Fully responsive layout that works seamlessly on all devices
